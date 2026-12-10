@@ -33,7 +33,7 @@ data-cleaning-and-preprocessing-pipeline/
 - Matplotlib
 - Seaborn
 - Scikit-learn
-- Jupyter Notebook
+- Google Colab
 
 ## ⚙️ Data Preprocessing Steps
 
@@ -67,9 +67,7 @@ data-cleaning-and-preprocessing-pipeline/
 - Apply StandardScaler to numerical features.
 
 ### 8. Data Visualization
-- Missing values heatmap
 - Boxplots for outlier detection
-- Histograms for distribution analysis
 - Correlation heatmap
 - Scatter plots for relationship analysis
 
@@ -90,13 +88,13 @@ cd data-cleaning-and-preprocessing-pipeline
 ### 3. Install Required Libraries
 
 ```bash
-pip install pandas numpy matplotlib seaborn scikit-learn jupyter
+pip install pandas numpy matplotlib seaborn scikit-learn 
 ```
 
-### 4. Run Jupyter Notebook
+### 4. Run Google Colab
 
 ```bash
-jupyter notebook
+Google Colab
 ```
 
 Open `data_cleaning_preprocessing.ipynb` and run the cells sequentially.
